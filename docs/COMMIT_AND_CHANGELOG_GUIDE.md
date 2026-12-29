@@ -27,7 +27,7 @@ release.yml runs semantic-release on the push to main:
   3. Bumps version in package.json, syncs manifest.json, builds the .mcpb bundle
   4. Commits "chore(release): x.y.z [skip ci]" and the tag, pushing to main
      (as the "Cognigy bypass branch protection" App, which bypasses branch protection)
-  5. Publishes to npm
+  5. Publishes to npm via OIDC trusted publishing from the `npm` environment (main only)
   6. Creates the GitHub release (notes + .mcpb asset + link to the README install section)
 ```
 

@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/Cognigy/cognigy-mcp/compare/v1.0.2...v1.1.0) (2026-12-30)
+
+### Features
+
+* **ci:** publish to npm only from main (CGY-55212) ([#38](https://github.com/Cognigy/cognigy-mcp/issues/38)) ([386e5da](https://github.com/Cognigy/cognigy-mcp/commit/386e5dacad4015917024dc873fe2083b4e6d9175))
+
 ## [1.0.3](https://github.com/Cognigy/cognigy-mcp/compare/v1.0.2...v1.0.3) (2026-06-03)
 
 ### Miscellaneous
